@@ -1,0 +1,617 @@
+<?xml version='1.0' encoding='utf-8'?>
+<shop version="2.0" date="2026-12-28 14:16">
+  <name>Garant smile</name>
+  <company>ООО "Стоматология 32 зуба Юг"</company>
+  <url>https://garantsmile.ru</url>
+  <picture>https://static.tildacdn.com/tild3336-6430-4461-b238-666161613733/ico.svg</picture>
+  <doctors>
+    <doctor id="1">
+      <name>Халефов Халидин Юлудинович</name>
+      <url>https://garantsmile.ru/halefov-halidin-yuludinovich</url>
+      <description>Основатель клиники. Стоматолог–ортопед, имплантолог, гнатолог</description>
+      <picture>https://static.tildacdn.com/tild6639-3035-4339-b863-323635323034/6.png</picture>
+      <experience_years>7</experience_years>
+      <education>
+        <organization>Ростовский государственный медицинский университет</organization>
+        <finish_year>2019</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="2">
+      <name>Халефова Гюзель Эседулаховна</name>
+      <url>https://garantsmile.ru/halefova-gyuzel-esedulahovna</url>
+      <description>Врач-стоматолог, ортодонт, детский ортодонт</description>
+      <picture>https://static.tildacdn.com/tild6239-3336-4033-b864-613262366564/5.png</picture>
+      <experience_years>5</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2021</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="3">
+      <name>Дмитриева Анна Васильевна</name>
+      <url>https://garantsmile.ru/dmitrieva-anna-vasilevna</url>
+      <description>Стоматолог терапевт, эндодонтист</description>
+      <picture>https://static.tildacdn.com/tild3937-6435-4936-b664-323535653238/11.png</picture>
+      <experience_years>15</experience_years>
+      <education>
+        <organization>Красноярский государственный медицинский университет имени профессора Войно-Ясенецкого</organization>
+        <finish_year>2011</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="4">
+      <name>Гелои Роми Кялашевич</name>
+      <url>https://garantsmile.ru/geloi-romi-kyalashevich</url>
+      <description>Врач-стоматолог, хирург, имплантолог</description>
+      <picture>https://static.tildacdn.com/tild3534-6337-4436-b136-663535313634/4.png</picture>
+      <experience_years>3</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2023</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="5">
+      <name>Гаврилов Михаил Сергеевич</name>
+      <url>https://garantsmile.ru/gavrilov-mihail-sergeevich</url>
+      <description>Стоматолог–ортодонт гнатолог</description>
+      <picture>https://static.tildacdn.com/tild6363-6563-4633-b462-663964666364/7.png</picture>
+      <experience_years>6</experience_years>
+      <education>
+        <organization>Алтайский государственный медицинский университет</organization>
+        <finish_year>2020</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="6">
+      <name>Симонян Юлиана Викторовна</name>
+      <url>https://garantsmile.ru/simonyan-yuliana-viktorovna</url>
+      <description>Стоматолог терапевт, эндодонтист</description>
+      <picture>https://static.tildacdn.com/tild6635-3566-4538-a134-646564656265/13.png</picture>
+      <experience_years>5</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2021</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="7">
+      <name>Ефимиади Михаил Константинович</name>
+      <url>https://garantsmile.ru/efimiadi-mihail-konstantinovich</url>
+      <description>Главный врач. Ортопед</description>
+      <picture>https://static.tildacdn.com/tild6535-3935-4166-b736-353363666530/15.png</picture>
+      <experience_years>5</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2021</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="8">
+      <name>Хатаян Рубен Ашотович</name>
+      <url>https://garantsmile.ru/hatayan-ruben-ashotovich</url>
+      <description>Гигиенист</description>
+      <picture>https://static.tildacdn.com/tild3837-3862-4034-a265-376562343639/1.png</picture>
+      <experience_years>6</experience_years>
+      <education>
+        <organization>Краснодарский краевой базовый медицинский колледж (ККБМК)</organization>
+        <finish_year>2020</finish_year>
+      </education>
+    </doctor>
+    <doctor id="9">
+      <name>Алимурадов Сарухан Тамирланович</name>
+      <url>https://garantsmile.ru/alimuradov-saruhan-tamirlanovich</url>
+      <description>Врач-стоматолог, хирург</description>
+      <picture>https://static.tildacdn.com/tild6434-3162-4637-b337-393038323730/9.png</picture>
+      <experience_years>1</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2025</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="10">
+      <name>Мустафаев Хизир Муслимович</name>
+      <url>https://garantsmile.ru/mustafaev-hizir-muslimovich</url>
+      <description>Врач-стоматолог, терапевт</description>
+      <picture>https://static.tildacdn.com/tild3233-3764-4539-b831-656163646135/3.png</picture>
+      <experience_years>8</experience_years>
+      <education>
+        <organization>Кабардино-Балкарский государственный университет</organization>
+        <finish_year>2018</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="11">
+      <name>Белозёрова Арина Родионовна</name>
+      <url>https://garantsmile.ru/belozerova-arina-rodionovna</url>
+      <description>Врач-стоматолог, хирург</description>
+      <picture>https://static.tildacdn.com/tild3535-6637-4430-b938-356331303132/8.png</picture>
+      <experience_years>1</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2025</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="12">
+      <name>Дулунц Игорь Андраникович</name>
+      <url>https://garantsmile.ru/dulunts-igor-andranikovich</url>
+      <description>Стоматолог-имплантолог</description>
+      <picture>https://static.tildacdn.com/tila3935-3833-4561-b861-373666396463/dulunc-igor.jpg</picture>
+      <experience_years>4</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2022</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="13">
+      <name>Вознесенская Валерия Алексеевна</name>
+      <url>https://garantsmile.ru/voznesenskaya-valeriya-alekseevna</url>
+      <description>Стоматолог-ортодонт</description>
+      <picture>https://static.tildacdn.com/tila6334-3035-4437-b235-363733616132/3347326-1273696-vozn.jpg</picture>
+      <experience_years>3</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2023</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="14">
+      <name>Радченко Юлия Юрьевна</name>
+      <url>https://garantsmile.ru/radchenko-yuliya-yurevna</url>
+      <description>Стоматолог</description>
+      <picture>https://static.tildacdn.com/tila6633-3832-4562-b334-306531316365/gs-doctor-2.jpg</picture>
+      <experience_years>0</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2026</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="15">
+      <name>Татаринцева Дарья Андреевна</name>
+      <url>https://garantsmile.ru/tatarintseva-darya-andreevna</url>
+      <description>Стоматолог-ортодонт</description>
+      <picture>https://static.tildacdn.com/tila6631-3738-4465-a361-353962366664/5337350-1427979-tata.jpg</picture>
+      <experience_years>0</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2026</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="16">
+      <name>Махмудов Насим Магомедович</name>
+      <url>https://garantsmile.ru/mahmudov-nasim-magomedovich</url>
+      <description>Стоматолог, эндодонтист</description>
+      <picture>https://static.tildacdn.com/tila3831-3430-4438-b431-343139626132/gs-4.jpg</picture>
+      <experience_years>3</experience_years>
+      <education>
+        <organization>Дагестанский государственный медицинский университет</organization>
+        <finish_year>2023</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="17">
+      <name>Обари Фуад Мустафович</name>
+      <url>https://garantsmile.ru/obari-fuad-mustafovich</url>
+      <description>Стоматолог-ортопед</description>
+      <picture>https://static.tildacdn.com/tila3334-6462-4561-b064-313266633038/1694745-650232-obari.jpg</picture>
+      <experience_years>8</experience_years>
+      <education>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2018</finish_year>
+        <specialization>Стоматология</specialization>
+      </education>
+    </doctor>
+    <doctor id="18">
+      <name>Владимирова Ксения Александровна</name>
+      <url>https://garantsmile.ru/vladimirova-kseniya-aleksandrovna</url>
+      <description>Стоматолог-ортодонт</description>
+      <picture>https://static.tildacdn.com/tila6631-3739-4966-b835-356665623061/gs-6.jpg</picture>
+    </doctor>
+  </doctors>
+  <clinics>
+    <clinic id="DL100">
+      <url>https://garantsmile.ru/kontakty</url>
+      <picture>https://static.tildacdn.com/tild3336-6430-4461-b238-666161613733/ico.svg</picture>
+      <name>Гарант Смайл</name>
+      <city>Краснодар</city>
+      <address>Длинная ул., 100</address>
+      <phone>+79326982252</phone>
+      <company_id>162287623681</company_id>
+    </clinic>
+    <clinic id="1M277">
+      <url>https://garantsmile.ru/kontakty</url>
+      <picture>https://static.tildacdn.com/tild3336-6430-4461-b238-666161613733/ico.svg</picture>
+      <name>Гарант Смайл</name>
+      <city>Краснодар</city>
+      <address>ул. 1 Мая, 277</address>
+      <phone>+79186863232</phone>
+      <company_id>47438614973</company_id>
+    </clinic>
+  </clinics>
+  <services>
+    <service id="primary">
+      <name>Первичный прием</name>
+    </service>
+  </services>
+  <offers>
+    <offer id="gs_1">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="1">
+          <speciality>стоматолог-ортопед</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_2">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="1">
+          <speciality>стоматолог-имплантолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_3">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="1">
+          <speciality>гнатолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_4">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="1">
+          <speciality>стоматолог-ортопед</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_5">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="1">
+          <speciality>стоматолог-имплантолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_6">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="1">
+          <speciality>гнатолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_7">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="1">
+          <speciality>стоматолог-хирург</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_8">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="2">
+          <speciality>стоматолог-ортодонт</speciality>
+          <children_appointment>true</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_9">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="2">
+          <speciality>стоматолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_10">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="2">
+          <speciality>стоматолог-ортодонт</speciality>
+          <children_appointment>true</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_11">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="2">
+          <speciality>стоматолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_12">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="3">
+          <speciality>стоматолог-эндодонт</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_13">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="4">
+          <speciality>стоматолог-имплантолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_14">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="5">
+          <speciality>стоматолог-ортодонт</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_15">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="6">
+          <speciality>стоматолог-эндодонт</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_16">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="7">
+          <speciality>стоматолог-ортопед</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_17">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="8">
+          <speciality>стоматолог-гигиенист</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_18">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="9">
+          <speciality>стоматолог-хирург</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_19">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="10">
+          <speciality>стоматолог-ортопед</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_20">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="10">
+          <speciality>стоматолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_21">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="11">
+          <speciality>стоматолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_22">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="11">
+          <speciality>стоматолог-хирург</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_23">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="11">
+          <speciality>стоматолог-имплантолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_24">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="12">
+          <speciality>стоматолог-имплантолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_25">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="13">
+          <speciality>стоматолог-ортодонт</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_26">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="14">
+          <speciality>стоматолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_27">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="DL100">
+        <doctor id="15">
+          <speciality>стоматолог-ортодонт</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_28">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="16">
+          <speciality>стоматолог</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_29">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="16">
+          <speciality>стоматолог-эндодонт</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_30">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="17">
+          <speciality>стоматолог-ортопед</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+    <offer id="gs_31">
+      <appointment>true</appointment>
+      <service id="primary" />
+      <clinic id="1M277">
+        <doctor id="18">
+          <speciality>стоматолог-ортодонт</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+  </offers>
+</shop>
