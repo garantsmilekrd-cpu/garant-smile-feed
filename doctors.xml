@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<shop version="2.0" date="2026-12-28 14:16">
+<shop version="2.0" date="2026-12-28 16:56">
   <name>Garant smile</name>
   <company>ООО "Стоматология 32 зуба Юг"</company>
   <url>https://garantsmile.ru</url>
-  <picture>https://static.tildacdn.com/tild3336-6430-4461-b238-666161613733/ico.svg</picture>
+  <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/logo.svg</picture>
   <doctors>
     <doctor id="1">
       <name>Халефов Халидин Юлудинович</name>
       <url>https://garantsmile.ru/halefov-halidin-yuludinovich</url>
       <description>Основатель клиники. Стоматолог–ортопед, имплантолог, гнатолог</description>
-      <picture>https://static.tildacdn.com/tild6639-3035-4339-b863-323635323034/6.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-1.png</picture>
       <experience_years>7</experience_years>
       <education>
         <organization>Ростовский государственный медицинский университет</organization>
@@ -21,7 +21,7 @@
       <name>Халефова Гюзель Эседулаховна</name>
       <url>https://garantsmile.ru/halefova-gyuzel-esedulahovna</url>
       <description>Врач-стоматолог, ортодонт, детский ортодонт</description>
-      <picture>https://static.tildacdn.com/tild6239-3336-4033-b864-613262366564/5.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-2.png</picture>
       <experience_years>5</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -33,7 +33,7 @@
       <name>Дмитриева Анна Васильевна</name>
       <url>https://garantsmile.ru/dmitrieva-anna-vasilevna</url>
       <description>Стоматолог терапевт, эндодонтист</description>
-      <picture>https://static.tildacdn.com/tild3937-6435-4936-b664-323535653238/11.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-3.png</picture>
       <experience_years>15</experience_years>
       <education>
         <organization>Красноярский государственный медицинский университет имени профессора Войно-Ясенецкого</organization>
@@ -45,7 +45,7 @@
       <name>Гелои Роми Кялашевич</name>
       <url>https://garantsmile.ru/geloi-romi-kyalashevich</url>
       <description>Врач-стоматолог, хирург, имплантолог</description>
-      <picture>https://static.tildacdn.com/tild3534-6337-4436-b136-663535313634/4.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-4.png</picture>
       <experience_years>3</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -57,7 +57,7 @@
       <name>Гаврилов Михаил Сергеевич</name>
       <url>https://garantsmile.ru/gavrilov-mihail-sergeevich</url>
       <description>Стоматолог–ортодонт гнатолог</description>
-      <picture>https://static.tildacdn.com/tild6363-6563-4633-b462-663964666364/7.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-5.png</picture>
       <experience_years>6</experience_years>
       <education>
         <organization>Алтайский государственный медицинский университет</organization>
@@ -69,7 +69,7 @@
       <name>Симонян Юлиана Викторовна</name>
       <url>https://garantsmile.ru/simonyan-yuliana-viktorovna</url>
       <description>Стоматолог терапевт, эндодонтист</description>
-      <picture>https://static.tildacdn.com/tild6635-3566-4538-a134-646564656265/13.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-6.png</picture>
       <experience_years>5</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -81,7 +81,7 @@
       <name>Ефимиади Михаил Константинович</name>
       <url>https://garantsmile.ru/efimiadi-mihail-konstantinovich</url>
       <description>Главный врач. Ортопед</description>
-      <picture>https://static.tildacdn.com/tild6535-3935-4166-b736-353363666530/15.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-7.png</picture>
       <experience_years>5</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -93,7 +93,7 @@
       <name>Хатаян Рубен Ашотович</name>
       <url>https://garantsmile.ru/hatayan-ruben-ashotovich</url>
       <description>Гигиенист</description>
-      <picture>https://static.tildacdn.com/tild3837-3862-4034-a265-376562343639/1.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-8.png</picture>
       <experience_years>6</experience_years>
       <education>
         <organization>Краснодарский краевой базовый медицинский колледж (ККБМК)</organization>
@@ -104,7 +104,7 @@
       <name>Алимурадов Сарухан Тамирланович</name>
       <url>https://garantsmile.ru/alimuradov-saruhan-tamirlanovich</url>
       <description>Врач-стоматолог, хирург</description>
-      <picture>https://static.tildacdn.com/tild6434-3162-4637-b337-393038323730/9.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-9.png</picture>
       <experience_years>1</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -116,7 +116,7 @@
       <name>Мустафаев Хизир Муслимович</name>
       <url>https://garantsmile.ru/mustafaev-hizir-muslimovich</url>
       <description>Врач-стоматолог, терапевт</description>
-      <picture>https://static.tildacdn.com/tild3233-3764-4539-b831-656163646135/3.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-10.png</picture>
       <experience_years>8</experience_years>
       <education>
         <organization>Кабардино-Балкарский государственный университет</organization>
@@ -128,7 +128,7 @@
       <name>Белозёрова Арина Родионовна</name>
       <url>https://garantsmile.ru/belozerova-arina-rodionovna</url>
       <description>Врач-стоматолог, хирург</description>
-      <picture>https://static.tildacdn.com/tild3535-6637-4430-b938-356331303132/8.png</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-11.png</picture>
       <experience_years>1</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -140,7 +140,7 @@
       <name>Дулунц Игорь Андраникович</name>
       <url>https://garantsmile.ru/dulunts-igor-andranikovich</url>
       <description>Стоматолог-имплантолог</description>
-      <picture>https://static.tildacdn.com/tila3935-3833-4561-b861-373666396463/dulunc-igor.jpg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-12.jpg</picture>
       <experience_years>4</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -152,7 +152,7 @@
       <name>Вознесенская Валерия Алексеевна</name>
       <url>https://garantsmile.ru/voznesenskaya-valeriya-alekseevna</url>
       <description>Стоматолог-ортодонт</description>
-      <picture>https://static.tildacdn.com/tila6334-3035-4437-b235-363733616132/3347326-1273696-vozn.jpg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-13.jpg</picture>
       <experience_years>3</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -164,7 +164,7 @@
       <name>Радченко Юлия Юрьевна</name>
       <url>https://garantsmile.ru/radchenko-yuliya-yurevna</url>
       <description>Стоматолог</description>
-      <picture>https://static.tildacdn.com/tila6633-3832-4562-b334-306531316365/gs-doctor-2.jpg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-14.jpg</picture>
       <experience_years>0</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -176,7 +176,7 @@
       <name>Татаринцева Дарья Андреевна</name>
       <url>https://garantsmile.ru/tatarintseva-darya-andreevna</url>
       <description>Стоматолог-ортодонт</description>
-      <picture>https://static.tildacdn.com/tila6631-3738-4465-a361-353962366664/5337350-1427979-tata.jpg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-15.jpg</picture>
       <experience_years>0</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -188,7 +188,7 @@
       <name>Махмудов Насим Магомедович</name>
       <url>https://garantsmile.ru/mahmudov-nasim-magomedovich</url>
       <description>Стоматолог, эндодонтист</description>
-      <picture>https://static.tildacdn.com/tila3831-3430-4438-b431-343139626132/gs-4.jpg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-16.jpg</picture>
       <experience_years>3</experience_years>
       <education>
         <organization>Дагестанский государственный медицинский университет</organization>
@@ -200,7 +200,7 @@
       <name>Обари Фуад Мустафович</name>
       <url>https://garantsmile.ru/obari-fuad-mustafovich</url>
       <description>Стоматолог-ортопед</description>
-      <picture>https://static.tildacdn.com/tila3334-6462-4561-b064-313266633038/1694745-650232-obari.jpg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-17.jpg</picture>
       <experience_years>8</experience_years>
       <education>
         <organization>Кубанский государственный медицинский университет</organization>
@@ -212,13 +212,13 @@
       <name>Владимирова Ксения Александровна</name>
       <url>https://garantsmile.ru/vladimirova-kseniya-aleksandrovna</url>
       <description>Стоматолог-ортодонт</description>
-      <picture>https://static.tildacdn.com/tila6631-3739-4966-b835-356665623061/gs-6.jpg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/doctor-18.jpg</picture>
     </doctor>
   </doctors>
   <clinics>
     <clinic id="DL100">
       <url>https://garantsmile.ru/kontakty</url>
-      <picture>https://static.tildacdn.com/tild3336-6430-4461-b238-666161613733/ico.svg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/logo.svg</picture>
       <name>Гарант Смайл</name>
       <city>Краснодар</city>
       <address>Длинная ул., 100</address>
@@ -227,7 +227,7 @@
     </clinic>
     <clinic id="1M277">
       <url>https://garantsmile.ru/kontakty</url>
-      <picture>https://static.tildacdn.com/tild3336-6430-4461-b238-666161613733/ico.svg</picture>
+      <picture>https://garantsmilekrd-cpu.github.io/garant-smile-feed/logo.svg</picture>
       <name>Гарант Смайл</name>
       <city>Краснодар</city>
       <address>ул. 1 Мая, 277</address>
